@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,body{
+    height:100%;
+    width:100%;
+}
+
+body{
+    background:black;
+    color:white;
+}
+
+/* NAVBAR */
+#nav{
+    height:70px;
+    background:rgba(0,0,0,0.85);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+
+#nav h4{
+    font-weight:400;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#nav h4:hover{
+    opacity:0.6;
+}
+
+/* SECTIONS */
+.section{
+    opacity:0;
+    transform:translateY(50px);
+    transition:0.8s ease;
+}
+
+.section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* HERO */
+#center{
+    height:90vh;
+    background:url("https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_small_2x.jpg")
+    center/contain no-repeat;
+    text-align:center;
+    padding-top:80px;
+}
+
+#center h1{
+    font-size:60px;
+}
+
+#center h5{
+    font-size:35px;
+    font-weight:300;
+}
+
+/* BUTTONS */
+.btn-group{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+button{
+    padding:13px 25px;
+    border-radius:50px;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    opacity:0.9;
+}
+
+.primary{
+    background:royalblue;
+    color:white;
+}
+
+.secondary{
+    background:white;
+    color:black;
+}
+
+/* IPHONE AIR */
+#mid{
+    height:90vh;
+    background:url("https://www.apple.com/v/home/ch/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_small_2x.jpg")
+    center/cover no-repeat;
+    text-align:center;
+    padding-top:80px;
+    color:black;
+}
+
+#mid h1{
+    font-size:70px;
+}
+
+#mid h4{
+    font-size:22px;
+    font-weight:400;
+}
+
+/* BOTTOM */
+#bottom{
+    display:flex;
+    gap:10px;
+    padding:10px;
+}
+
+.box{
+    width:50%;
+    height:600px;
+    background-size:cover;
+    background-position:center;
+    text-align:center;
+    padding-top:40px;
+}
+
+#bt1{
+    background-image:url("./promo_airpodspro_3__f6xmza7bglei_medium.jpg");
+}
+
+#bt2{
+    background-image:url("./promo_apple_watch_series_11__b63hxviqvonm_medium.jpg");
+}
+
+.box h1{
+    font-size:45px;
+    color:gray;
+}
+
+.box h4{
+    font-size:22px;
+    color:gray;
+}
